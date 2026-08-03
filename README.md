@@ -1,2 +1,2 @@
 # tetrawear-tracker
-issuetracker for tetrawear
+Issuetracker and discussion for tetrawear, an armor addon for tetra.
